@@ -1,0 +1,12 @@
+<resources>
+    <string name="app_name">CUZZ IV</string>
+    <string name="stage_badge">STAGE 1–2 ACTIVE</string>
+    <string name="header_subtitle">LibertyRecompAndroid (GPLv3) • Native ARM64 Build Foundation &amp; Hardware Probe</string>
+    <string name="action_rescan">Rescan Device</string>
+    <string name="action_export_txt">Export Report TXT</string>
+    <string name="section_hardware_probe">Device &amp; Vulkan Compatibility</string>
+    <string name="section_engine_libs">LibertyRecomp Native Libraries</string>
+    <string name="section_stage_tracker">Development Stages</string>
+    <string name="export_success">Diagnostic report saved.</string>
+    <string name="export_failed">Failed to save report: %1$s</string>
+</resources>

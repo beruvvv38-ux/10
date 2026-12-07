@@ -1,0 +1,6 @@
+{
+  "name": "CUZZ IV",
+  "description": "Native Android GTA IV launcher and LibertyRecomp engine integration project targeting ARM64 Snapdragon/Adreno devices.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
